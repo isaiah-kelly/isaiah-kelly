@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I’m Isaiah 👋
 
-<!--
-**isaiah-kelly/isaiah-kelly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an Applied Data Analytics student with experience in:
 
-Here are some ideas to get you started:
+- Python (pandas, scikit-learn, NumPy)
+- SQL (relational database design & complex queries)
+- Tableau & Power BI
+- Machine Learning & Predictive Modeling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- Building portfolio-ready analytics projects
+- Strengthening SQL and data modeling skills
+- Preparing for a Data Analytics Internship (Summer 2026)
+
+## Projects (Coming Soon)
+- Penguin Species Classification (Machine Learning)
+- Vinyl Record Database Design (SQL)
+- Interactive Business Dashboard
